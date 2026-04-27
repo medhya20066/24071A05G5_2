@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>QuizBee</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      font-family: Arial, sans-serif;
+      background: #ffffff;
+      color: #000000;
+    }
+
+    .header {
+      background: #000000;
+      color: #ffffff;
+      text-align: center;
+      padding: 16px;
+      position: sticky;
+      top: 0;
+      z-index: 999;
+    }
+
+    .header h1 {
+      font-size: 1.4rem;
+      font-weight: bold;
+      letter-spacing: 1px;
+    }
+
+    .header .rollno {
+      font-size: 0.85rem;
+      margin-top: 4px;
+      color: #cccccc;
+    }
+
+    .container {
+      max-width: 700px;
+      margin: 30px auto;
+      padding: 0 20px 40px;
+    }
+
+    .question {
+      margin-bottom: 20px;
+      padding: 16px;
+      border: 1px solid #000000;
+    }
+
+    .question p {
+      font-weight: bold;
+      margin-bottom: 10px;
+      font-size: 0.95rem;
+    }
+
+    .question label {
+      display: block;
+      margin: 6px 0;
+      font-size: 0.9rem;
+      cursor: pointer;
+    }
+
+    input[type="text"] {
+      padding: 8px 10px;
+      border: 1px solid #000000;
+      width: 60%;
+      font-size: 0.95rem;
+      margin-top: 6px;
+    }
+
+    button {
+      display: block;
+      width: 100%;
+      padding: 12px;
+      background: #000000;
+      color: #ffffff;
+      font-size: 1rem;
+      font-weight: bold;
+      border: none;
+      cursor: pointer;
+      margin-top: 20px;
+    }
+
+    button:hover {
+      background: #333333;
+    }
+
+    footer {
+      text-align: center;
+      padding: 12px;
+      background: #000000;
+      color: #ffffff;
+      font-size: 0.85rem;
+      margin-top: 40px;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="header">
+    <h1>QuizBee</h1>
+    <div class="rollno">24071A05G5</div>
+  </div>
+
+  <div class="container">
+    <form action="http://localhost:8080/QuizBee/quiz" method="post">
+
+      <div class="question">
+        <p>1. Enter your name:</p>
+        <input type="text" name="studentName" placeholder="Your name" required />
+      </div>
+
+      <div class="question">
+        <p>2. What is the capital of France?</p>
+        <label><input type="radio" name="q1" value="Berlin"> Berlin</label>
+        <label><input type="radio" name="q1" value="Madrid"> Madrid</label>
+        <label><input type="radio" name="q1" value="Paris"> Paris</label>
+        <label><input type="radio" name="q1" value="Rome"> Rome</label>
+      </div>
+
+      <div class="question">
+        <p>3. Which planet is known as the Red Planet?</p>
+        <label><input type="radio" name="q2" value="Venus"> Venus</label>
+        <label><input type="radio" name="q2" value="Mars"> Mars</label>
+        <label><input type="radio" name="q2" value="Jupiter"> Jupiter</label>
+        <label><input type="radio" name="q2" value="Saturn"> Saturn</label>
+      </div>
+
+      <div class="question">
+        <p>4. What is 12 x 12?</p>
+        <label><input type="radio" name="q3" value="124"> 124</label>
+        <label><input type="radio" name="q3" value="144"> 144</label>
+        <label><input type="radio" name="q3" value="132"> 132</label>
+        <label><input type="radio" name="q3" value="148"> 148</label>
+      </div>
+
+      <div class="question">
+        <p>5. Which element has the chemical symbol O?</p>
+        <label><input type="radio" name="q4" value="Gold"> Gold</label>
+        <label><input type="radio" name="q4" value="Osmium"> Osmium</label>
+        <label><input type="radio" name="q4" value="Oxygen"> Oxygen</label>
+        <label><input type="radio" name="q4" value="Oganesson"> Oganesson</label>
+      </div>
+
+      <div class="question">
+        <p>6. Who wrote Romeo and Juliet?</p>
+        <label><input type="radio" name="q5" value="Charles Dickens"> Charles Dickens</label>
+        <label><input type="radio" name="q5" value="Jane Austen"> Jane Austen</label>
+        <label><input type="radio" name="q5" value="Mark Twain"> Mark Twain</label>
+        <label><input type="radio" name="q5" value="William Shakespeare"> William Shakespeare</label>
+      </div>
+
+      <div class="question">
+        <p>7. What is the largest ocean on Earth?</p>
+        <label><input type="radio" name="q6" value="Atlantic Ocean"> Atlantic Ocean</label>
+        <label><input type="radio" name="q6" value="Indian Ocean"> Indian Ocean</label>
+        <label><input type="radio" name="q6" value="Arctic Ocean"> Arctic Ocean</label>
+        <label><input type="radio" name="q6" value="Pacific Ocean"> Pacific Ocean</label>
+      </div>
+
+      <div class="question">
+        <p>8. Which country invented the World Wide Web?</p>
+        <label><input type="radio" name="q7" value="USA"> USA</label>
+        <label><input type="radio" name="q7" value="UK"> UK</label>
+        <label><input type="radio" name="q7" value="Japan"> Japan</label>
+        <label><input type="radio" name="q7" value="Germany"> Germany</label>
+      </div>
+
+      <div class="question">
+        <p>9. How many sides does a hexagon have?</p>
+        <label><input type="radio" name="q8" value="5"> 5</label>
+        <label><input type="radio" name="q8" value="6"> 6</label>
+        <label><input type="radio" name="q8" value="7"> 7</label>
+        <label><input type="radio" name="q8" value="8"> 8</label>
+      </div>
+
+      <div class="question">
+        <p>10. What gas do plants absorb from the atmosphere?</p>
+        <label><input type="radio" name="q9" value="Oxygen"> Oxygen</label>
+        <label><input type="radio" name="q9" value="Nitrogen"> Nitrogen</label>
+        <label><input type="radio" name="q9" value="Carbon Dioxide"> Carbon Dioxide</label>
+        <label><input type="radio" name="q9" value="Hydrogen"> Hydrogen</label>
+      </div>
+
+      <div class="question">
+        <p>11. Which is the fastest land animal?</p>
+        <label><input type="radio" name="q10" value="Lion"> Lion</label>
+        <label><input type="radio" name="q10" value="Horse"> Horse</label>
+        <label><input type="radio" name="q10" value="Cheetah"> Cheetah</label>
+        <label><input type="radio" name="q10" value="Leopard"> Leopard</label>
+      </div>
+
+      <button type="submit">Submit</button>
+    </form>
+  </div>
+
+  <footer>Copyright 24071A05G5</footer>
+
+</body>
+</html>
